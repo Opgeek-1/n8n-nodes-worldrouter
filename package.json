@@ -1,0 +1,59 @@
+{
+	"name": "n8n-nodes-worldrouter",
+	"version": "0.1.0",
+	"description": "n8n chat model node for WorldRouter: Claude, Gemini, GPT, DeepSeek and GLM models through one OpenAI-compatible API key",
+	"license": "MIT",
+	"homepage": "https://github.com/Opgeek-1/n8n-nodes-worldrouter",
+	"keywords": [
+		"n8n-community-node-package",
+		"worldrouter",
+		"llm",
+		"ai",
+		"claude",
+		"gemini",
+		"gpt",
+		"deepseek"
+	],
+	"author": {
+		"name": "WorldRouter",
+		"email": "support@worldclaw.ai"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/Opgeek-1/n8n-nodes-worldrouter.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"aiNodeSdkVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/WorldRouterApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/WorldRouterChatModel/WorldRouterChatModel.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*",
+		"@n8n/ai-node-sdk": "*"
+	}
+}
